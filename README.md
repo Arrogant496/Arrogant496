@@ -1,16 +1,24 @@
-## Hi there 👋
+### 你好 👋，我是郭怡丹
+莆田学院软件工程专业在读，致力于成为一名优秀的后端开发/软件测试工程师。
 
-<!--
-**Arrogant496/Arrogant496** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### 🎓 教育背景
+- 莆田学院 软件工程 本科（预计2027年毕业）
+- 已通过 **软考中级（软件设计师）** 认证
+- 多次获得校一等奖学金，英语六级 507 分，可流畅阅读英文技术文档
 
-Here are some ideas to get you started:
+#### 💻 技术栈
+- **编程语言**：Java、C语言、Python
+- **数据库**：MySQL
+- **核心能力**：面向对象编程、数据结构与算法、Git 版本控制、软件开发全流程
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🏆 竞赛与实践
+- 福建省蓝桥杯程序设计大赛 三等奖
+- 2025牛客寒假训练营 三等奖
+- 独立开发《黄金矿工》Java桌面小游戏，实现物理碰撞检测与多关卡计分
+- 担任学生选课系统项目组长，统筹团队完成需求分析、编码与联调
+
+#### 📫 联系方式
+- 邮箱：2124933496@qq.com
+- GitHub：https://github.com/Arrogant496
+
+热爱编程与技术，乐于在项目中学习成长，期待与你合作！
